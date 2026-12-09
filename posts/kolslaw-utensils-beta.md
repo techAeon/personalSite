@@ -8,7 +8,7 @@ Every patent practitioner has a list of tasks that take twenty minutes and zero 
 
 None of that is lawyering, but all of it has to be right — and none of it is where a practitioner's time should go.
 
-For the past while I've been building tools for exactly that list. They're called **Kolslaw Utensils**, they're free, and as of today they have their own home at [utensils.kolslaw.com](https://utensils.kolslaw.com/).
+For the past while I've been building tools for exactly that list. They're called **Kolslaw Utensils**, they're free, and as of today they have a proper home on the Kolslaw site at [utensils.kolslaw.com](https://utensils.kolslaw.com/).
 
 ## What's in the drawer
 
@@ -40,7 +40,7 @@ That's also why I'm putting them out now. If you try one and something breaks, l
 
 ## Where this fits
 
-Utensils lives under [Kolslaw](https://kolslaw.com/utensils/), my Pennsylvania firm, which these days is mostly a workshop for building legal tools. My day job is leading the US practice group at 2SPL in Munich, and Utensils is what I build on the side for the friction I see every day in prosecution.
+Utensils lives under [Kolslaw](https://kolslaw.com/), my Pennsylvania firm, which these days is mostly a workshop for building legal tools. My day job is leading the US practice group at 2SPL in Munich, and Utensils is what I build on the side for the friction I see every day in prosecution.
 
 It's also part of a broader effort to make the mechanical side of patent practice cheaper and more accessible, alongside [Pulverhorn](/posts/why-pulverhorn-keeps-three-drafts/), the preissuance-submission platform, and Kollogue. The common thread is the same: let the software handle the parts that don't need judgment, so practitioners can spend their time on the parts that do.
 
